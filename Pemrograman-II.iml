@@ -8,8 +8,10 @@
       <sourceFolder url="file://$MODULE_DIR$/Modul_3" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Modul_4" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Modul_5" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Modul_6/src/main/java" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Modul_6/src/main/resources" type="java-resource" />
     </content>
-    <orderEntry type="inheritedJdk" />
+    <orderEntry type="jdk" jdkName="25" jdkType="JavaSDK" />
     <orderEntry type="sourceFolder" forTests="false" />
   </component>
 </module>
